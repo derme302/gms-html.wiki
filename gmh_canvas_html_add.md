@@ -14,6 +14,6 @@ Returns: Real
 Creates a new html element and positions it accordingly. The function returns an integer as an id that must be used in all other functions to access the particular html element.
 
 ### Example
-> _id = gmh_canvas_html_add(100, 100, '<input type="text" name="txtExample" value="My Value">');
+> _id = gmh_canvas_html_add(100, 100, "<input type="text" name="txtExample" value="My Value">");
 
 This will create a new HTML textbox at 100, 100 and the store its ID in the _id variable, you can then use this ID with other GMH functions to manipulate it later.
