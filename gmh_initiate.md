@@ -1,7 +1,7 @@
 Activates the extension
 
 ### Syntax
-gmh_initiate();
+> gmh_initiate();
 
 Returns: N/A
 
