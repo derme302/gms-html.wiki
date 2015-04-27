@@ -4,9 +4,9 @@ Allows you to add a snippet of HTML to your project, position is relative to you
 > gmh_canvas_html_add(x,y,html);
 
 Arguments:
-1. x - The x position you wish to place the object
-2. y - The y position you wish to place the object
-3. html - The snippet of HTML you wish to insert (In quotes)
+* x - The x position you wish to place the object
+* y - The y position you wish to place the object
+* html - The snippet of HTML you wish to insert (In quotes)
 
 Returns: Real
 
