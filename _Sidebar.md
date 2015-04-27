@@ -1,4 +1,4 @@
-[Reference](https://github.com/derme302/gmh/wiki/Reference)
+[Home](https://github.com/derme302/gmh/wiki)
 
 [gmh_initiate](https://github.com/derme302/gmh/wiki/gmh_initiate)
 
