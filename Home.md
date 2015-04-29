@@ -1,7 +1,7 @@
 ## Core (v1.2.5+)
 * [gmh_initiate](https://github.com/derme302/gmh/wiki/gmh_initiate)
 * [gmh_canvas_html_add](https://github.com/derme302/gmh/wiki/gmh_canvas_html_add)
-* gmh_canvas_html_remove(id) - Destroys the html element, do this when you are done using the element.
+* [gmh_canvas_html_remove](https://github.com/derme302/gmh/wiki/gmh_canvas_html_remove)
 * gmh_canvas_html_hide(id) - Makes the html element invisible.
 * gmh_canvas_html_show(id) - Makes the html element visible.
 * gmh_canvas_html_get_value(id); - Gets the value from a HTML object like a textbox, be careful to use this function only with objects that have values
